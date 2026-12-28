@@ -10,5 +10,4 @@ jobs:
 
     steps:
       - name: step01
-        run: |
-          echo "Welcome To the First ever workflow"
+        run: echo "Welcome To the First ever workflow"
