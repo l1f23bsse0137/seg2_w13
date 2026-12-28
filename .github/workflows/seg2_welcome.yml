@@ -1,9 +1,14 @@
-name:  seg2_first_workflow
+
+name: seg2_first_workflow
+
 on:
-     workflow_dispatch:
-jobs: 
-    job01:
-        runs-on:  ubuntu-latest
-        steps:
-            - name:  step01
-               run:  echo "Welcome To the First ever workflow"
+  workflow_dispatch:
+
+jobs:
+  job01:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: step01
+        run: |
+          echo "Welcome To the First ever workflow"
